@@ -1,0 +1,11 @@
+com\example\playreserve\model\Usuario.class
+com\example\playreserve\controller\ReservaController.class
+com\example\playreserve\model\Cancha.class
+com\example\playreserve\controller\CanchaController.class
+com\example\playreserve\repository\CanchaRepository.class
+com\example\playreserve\repository\UsuarioRepository.class
+com\example\playreserve\model\Reserva.class
+com\example\playreserve\config\OpenApiConfig.class
+com\example\playreserve\controller\UsuarioController.class
+com\example\playreserve\PlayReserveApplication.class
+com\example\playreserve\repository\ReservaRepository.class
